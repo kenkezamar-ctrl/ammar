@@ -16,8 +16,15 @@ This repository is the central index for research works by Amar Kenzari. The DOI
 | 4 | هل سبق الزمن المادة والفضاء؟ دراسة نقدية للزمن والزمكان وحدود النماذج الكونية | 35024722 | [10.6084/m9.figshare.35024722](https://doi.org/10.6084/m9.figshare.35024722) |
 | 5 | الذات والقرين والقلب والفؤاد: دراسة مفاهيمية قرآنية في ضوء علم النفس المعرفي وعلم الأعصاب | 35020843 | [10.6084/m9.figshare.35020843](https://doi.org/10.6084/m9.figshare.35020843) |
 | 6 | الانفجار العظيم حقيقة فيزيائية غير ملموسة: من الزوجية الخلقية إلى اتساع المقاييس القرآنية | 35147464 | [10.6084/m9.figshare.35147464](https://doi.org/10.6084/m9.figshare.35147464) |
+| 7 | قراءة بينية في نشأة الإنسان بين التدرج البيولوجي والتكريم الروحاني | 35221015 | [10.6084/m9.figshare.35221015](https://doi.org/10.6084/m9.figshare.35221015) |
 
 ## Latest publication
+
+- **Research record:** [07-human-origins-biological-progression-spiritual-honoring.md](publications/07-human-origins-biological-progression-spiritual-honoring.md)
+- **Figshare DOI:** [10.6084/m9.figshare.35221015](https://doi.org/10.6084/m9.figshare.35221015)
+- **WordPress research page:** [قراءة بينية في نشأة الإنسان بين التدرج البيولوجي والتكريم الروحاني](https://amarkenzari.wordpress.com/bibliotheque-de-recherche/human-four-stage-development-genetics-cognitive-psychology/)
+
+## Previous publication
 
 - **Research record:** [06-big-bang-physical-fact-quranic-scales.md](publications/06-big-bang-physical-fact-quranic-scales.md)
 - **Figshare DOI:** [10.6084/m9.figshare.35147464](https://doi.org/10.6084/m9.figshare.35147464)
