@@ -19,6 +19,8 @@ This repository is the central index for research works by Amar Kenzari. The DOI
 | 7 | قراءة بينية في نشأة الإنسان بين التدرج البيولوجي والتكريم الروحاني | 35221015 | [10.6084/m9.figshare.35221015](https://doi.org/10.6084/m9.figshare.35221015) |
 | 8 | من النور إلى النار: دراسة بينية في تحولات الضوء والطاقة في النبات والظواهر الطبيعية | 35289685 | [10.6084/m9.figshare.35289685](https://doi.org/10.6084/m9.figshare.35289685) |
 
+> **Verification status:** This is the current eight-record index already present in this repository. DOI metadata and publication status still need a direct record-by-record check against Figshare before this list is treated as fully verified.
+
 ## Latest publication
 
 - **Research record:** [08-from-light-to-fire-light-energy-transformations.md](publications/08-from-light-to-fire-light-energy-transformations.md)
@@ -35,6 +37,7 @@ This repository is the central index for research works by Amar Kenzari. The DOI
 
 - `publications/` — bibliographic records and links for each work.
 - `CITATION.cff` — citation metadata for this repository.
+- [REPOSITORY-MAP.md](REPOSITORY-MAP.md) — purpose and recommended role of every repository in this account.
 
 ## Publication and version note
 
@@ -44,7 +47,8 @@ The Figshare DOI record is the authoritative published version of each work. The
 
 - **WordPress research library:** [amarkenzari.wordpress.com/bibliotheque-de-recherche](https://amarkenzari.wordpress.com/bibliotheque-de-recherche/)
 - **Figshare author records:** [Research records on Figshare](https://figshare.com/)
-- **GitHub repository:** [kenkezamar-ctrl/ammar](https://github.com/kenkezamar-ctrl/ammar)
+- **WordPress source archive:** [kenkezamar-ctrl/ana](https://github.com/kenkezamar-ctrl/ana)
+- **GitHub central index:** [kenkezamar-ctrl/ammar](https://github.com/kenkezamar-ctrl/ammar)
 
 ## Author
 
